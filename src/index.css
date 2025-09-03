@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* StreamSpark Gaming Platform Design System - All colors must be HSL */
+
+@layer base {
+  :root {
+    /* Gaming Dark Theme Colors */
+    --background: 224 15% 6%;
+    --foreground: 210 40% 95%;
+
+    --card: 224 15% 8%;
+    --card-foreground: 210 40% 95%;
+
+    --popover: 224 15% 8%;
+    --popover-foreground: 210 40% 95%;
+
+    /* Gaming Purple Primary */
+    --primary: 270 70% 60%;
+    --primary-foreground: 224 15% 6%;
+    --primary-glow: 270 70% 70%;
+
+    /* Gaming Pink Secondary */
+    --secondary: 320 80% 65%;
+    --secondary-foreground: 224 15% 6%;
+    --secondary-glow: 320 80% 75%;
+
+    /* Muted Gaming Colors */
+    --muted: 224 15% 12%;
+    --muted-foreground: 210 20% 65%;
+
+    /* Gaming Accent - Cyan */
+    --accent: 180 80% 60%;
+    --accent-foreground: 224 15% 6%;
+
+    /* Gaming Success - Green */
+    --success: 120 60% 55%;
+    --success-foreground: 224 15% 6%;
+
+    /* Gaming Warning - Orange */
+    --warning: 30 100% 65%;
+    --warning-foreground: 224 15% 6%;
+
+    --destructive: 0 75% 60%;
+    --destructive-foreground: 210 40% 95%;
+
+    --border: 224 15% 15%;
+    --input: 224 15% 12%;
+    --ring: 270 70% 60%;
+
+    --radius: 0.5rem;
+
+    /* Gaming Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-secondary: linear-gradient(135deg, hsl(var(--secondary)), hsl(var(--secondary-glow)));
+    --gradient-gaming: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+    --gradient-dark: linear-gradient(180deg, hsl(224 15% 8%), hsl(224 15% 6%));
+
+    /* Gaming Shadows */
+    --shadow-glow: 0 0 30px hsl(var(--primary) / 0.3);
+    --shadow-secondary: 0 0 30px hsl(var(--secondary) / 0.3);
+    --shadow-gaming: 0 10px 30px -10px hsl(var(--primary) / 0.4);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* Sidebar Colors */
+    --sidebar: var(--card);
+    --sidebar-foreground: var(--card-foreground);
+    --sidebar-primary: var(--primary);
+    --sidebar-primary-foreground: var(--primary-foreground);
+    --sidebar-accent: var(--accent);
+    --sidebar-accent-foreground: var(--accent-foreground);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--ring);
+  }
+
+  .dark {
+    /* Dark mode already set as default for gaming theme */
+    --background: 224 15% 6%;
+    --foreground: 210 40% 95%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
